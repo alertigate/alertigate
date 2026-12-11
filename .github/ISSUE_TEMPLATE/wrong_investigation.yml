@@ -1,0 +1,36 @@
+name: Wrong investigation
+description: AlertiGate named the wrong cause, missed the right one, or was sure when it shouldn't have been.
+labels: [investigation]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 2.4.0
+    validations:
+      required: true
+  - type: textarea
+    id: alert
+    attributes:
+      label: The alert or incident
+      description: What fired, and in which kind of workload.
+    validations:
+      required: true
+  - type: textarea
+    id: concluded
+    attributes:
+      label: What AlertiGate concluded
+      description: The cause it named and its confidence band.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the cause actually was
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence it missed or misread
+      description: Optional. A query, log line or event that would have changed the answer. Remove anything private.

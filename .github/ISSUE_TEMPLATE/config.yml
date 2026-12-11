@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://alertigate.com/docs/
+    about: Install, configuration, connectors and limits.
+  - name: Beta programme
+    url: https://alertigate.com/beta/
+    about: Run AlertiGate on your own alerts with a guided install.
